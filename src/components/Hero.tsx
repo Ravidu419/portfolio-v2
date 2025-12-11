@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Download, ArrowRight } from 'lucide-react';
-import profileImg from '../assests/profile4.png';
+import profileImg from './assests/profile4.png';
 
 
 
